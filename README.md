@@ -52,7 +52,7 @@ My previous background in mobile device programming has led me to develop a stro
 - SOC Automation Project
 
 ## Academic Reports
-- [Linux System Configuration Analysis Report](Assignment 1 - Linux Confiiguration Report.pdf)
+- [Linux System Configuration Analysis Report](./Assignment 1 - Linux Confiiguration Report.pdf)
 - Windows System Configuration Analysis Report
 - Wazuh Security Report
 - Linux Project Report
