@@ -5,7 +5,7 @@ I am a second-semester Cybersecurity & Networking student at Roger Williams Univ
 
 ## Objective
 
-My previous background in mobile device programming has led me to develop a strong passion for cybersecurity, and I am now eager to transition into field as an entry-level candidate. Specifically, I am aiming to become a GRC Analyst, Cloud Engineer, or SOC Analyst. I have obtained the CompTIA Security+ certification, as well as the Splunk Core Certified User and Microsoft Azure Fundamentals (AZ-900) certifications.
+My previous background in mobile device programming has led me to develop a strong passion for cybersecurity, and I am now eager to transition into the field as an entry-level candidate. Specifically, I am aiming to become a GRC Analyst, Cloud Engineer, or SOC Analyst. I have obtained the CompTIA Security+ certification, as well as the Splunk Core Certified User and Microsoft Azure Fundamentals (AZ-900) certifications.
 
 ## Skills
 
