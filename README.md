@@ -1,2 +1,54 @@
-# marco-tullio
-Personal projects, reports, labs, etc.
+# Hello, I'm CHANGEME
+<a href="https://linkedin.com/in/marcotullio"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+
+I am a second-semester Cybersecurity & Networking student at Roger Williams University, with additional minors in Digital Forensics, Cloud Computing, and Criminal Justice.
+
+## Objective
+
+My previous background in mobile device programming has led me to develop a strong passion for cybersecurity, and I am now eager to transition into field as an entry-level candidate. Specifically, I am aiming to become a GRC Analyst, Cloud Engineer, or SOC Analyst. I have obtained the CompTIA Security+ certification, as well as the Splunk Core Certified User and Microsoft Azure Fundamentals (AZ-900) certifications.
+
+## Skills
+
+| Skill                                         | Associated Project         |
+|-----------------------------------------------|----------------------------|
+| SIEM Implementation and Log Analysis          | <a href="https://google.com">Detection Lab</a>|
+| Network Traffic Monitoring and Attack Detection | <a href="https://google.com">Detection Lab</a>|
+| Security Automation with Shuffle SOAR         | SOC Automation Lab|
+| Incident Response Planning and Execution      | SOC Automation Lab|
+| Case Management with TheHive                  | SOC Automation Lab|
+| Scripting and Automation for Threat Mitigation | SOC Automation Lab|
+
+## Tools
+[Provide tools and break them down into categories. Use ChatGPT to help create the link - Remove this afterwards]]
+
+### Network
+<div>
+    <img src="https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Suricata-EF3B2D?&style=for-the-badge&logo=Suricata&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Zeek-777BB4?&style=for-the-badge&logo=Zeek&logoColor=white" />
+</div>
+
+### SIEM
+<div>
+    <img src="https://img.shields.io/badge/-Splunk-000000?&style=for-the-badge&logo=Splunk&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Elastic-005571?&style=for-the-badge&logo=Elastic&logoColor=white" />
+</div>
+
+## Certifications
+[Provide certifications that you have obtained. Use ChatGPT to help create the link - Remove this afterwards]]
+<div>
+<img src="https://img.shields.io/badge/-Security%2B-FF0000?&style=for-the-badge&logo=CompTIA&logoColor=white" />
+<img src="https://img.shields.io/badge/-Splunk%20Core%20Certified%20User-000000?style=for-the-badge&logo=splunk&logoColor=white" />
+<img src="https://img.shields.io/badge/-Microsoft%20Azure%20Fundamentals-0078D4?style=for-the-badge&logoColor=white" />
+</div>
+
+## Projects
+- Detection Lab
+- SOC Automation Project
+
+## Academic Reports
+- Linux System Configuration Analysis Report
+- Windows System Configuration Analysis Report
+- Wazuh Security Report
+- Linux Project Report
+- Domain Controller/Active Directory Report
