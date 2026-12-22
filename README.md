@@ -24,14 +24,20 @@ My previous background in mobile device programming has led me to develop a stro
 ### Network
 <div>
     <img src="https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Suricata-EF3B2D?&style=for-the-badge&logo=Suricata&logoColor=white" />
     <img src="https://img.shields.io/badge/-Zeek-777BB4?&style=for-the-badge&logo=Zeek&logoColor=white" />
 </div>
 
 ### SIEM
 <div>
     <img src="https://img.shields.io/badge/-Splunk-000000?&style=for-the-badge&logo=Splunk&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Elastic-005571?&style=for-the-badge&logo=Elastic&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Wazuh-005571?&style=for-the-badge&logo=wazuh&logoColor=white" />
+</div>
+
+### Digital Forensics
+<div>
+    <img src="https://img.shields.io/badge/-FTK%20Imager-005A9C?&style=for-the-badge&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Autopsy-DC143C?&style=for-the-badge&logoColor=white" />
+    <img src="https://img.shields.io/badge/-MOBILedit-FF6600?&style=for-the-badge&logoColor=white" />
 </div>
 
 ## Certifications
