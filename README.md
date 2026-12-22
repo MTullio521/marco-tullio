@@ -53,7 +53,7 @@ My previous background in mobile device programming has led me to develop a stro
 
 ## Academic Reports
 - [Linux System Configuration Analysis Report](./linux_configuration_report.pdf)
-- Windows System Configuration Analysis Report
-- Wazuh Security Report
-- Linux Project Report
-- Domain Controller/Active Directory Report
+- [Windows System Configuration Analysis Report](./windows_configuration_report.pdf)
+- [Wazuh Security Report](./wazuh_report.pdf)
+- [Linux Project Report](./linux_project_report.pdf)
+- [Active Directory Report](./active_directory_report.pdf)
