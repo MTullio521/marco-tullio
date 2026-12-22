@@ -52,6 +52,7 @@ My previous background in mobile device programming has led me to develop a stro
 - SOC Automation Project
 
 ## Academic Reports
+As part of my Applied Cyber Defense course at RWU, we were given virtual machines to analyze and complete projects on, as documented in the reports below:
 - [Linux System Configuration Analysis Report](./linux_configuration_report.pdf)
 - [Windows System Configuration Analysis Report](./windows_configuration_report.pdf)
 - [Wazuh Security Report](./wazuh_report.pdf)
